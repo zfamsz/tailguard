@@ -2,7 +2,7 @@
 
 Deadline: **15 Dec 2026 23:59 UTC (16 Dec 06:59 WIB)**. Winners: 22 Dec 2026.
 Submit at: https://superteam.fun/earn/hackathon/long-tail
-Submitter: famsz (Era Sinaga) — X @_crypton_id — https://earn.superteam.fun/t/zfamsz
+Submitter: zfamsz — X @_crypton_id — https://earn.superteam.fun/t/zfamsz
 
 ## Field drafts (copy-paste ready)
 

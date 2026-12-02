@@ -321,8 +321,8 @@ function scorePool(pool) {
 
 /* ---------- Data layer ---------- */
 const HOSTS = [
-  { base: "https://api.coingecko.com/api/v3", header: "x-cg-demo-api-key" },
   { base: "https://pro-api.coingecko.com/api/v3", header: "x-cg-pro-api-key" },
+  { base: "https://api.coingecko.com/api/v3", header: "x-cg-demo-api-key" },
 ];
 let lastCallAt = 0;
 
@@ -339,13 +339,12 @@ async function apiGet(path) {
       state.calls++;
       updateCalls();
       if (res.status === 401 || res.status === 403) { lastErr = new Error("badkey"); continue; }
-      if (!res.ok) throw new Error("HTTP " + res.status);
+      if (!res.ok) { lastErr = new Error("HTTP " + res.status); continue; }
       state.host = h.base;
       return await res.json();
     } catch (e) {
-      if (e.message === "badkey") { lastErr = e; continue; }
       lastErr = e;
-      break;
+      continue;
     }
   }
   throw lastErr || new Error("fetch failed");

@@ -1,0 +1,41 @@
+{
+  "data": {
+    "id": "solana_6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "type": "token",
+    "attributes": {
+      "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "name": "OFFICIAL TRUMP",
+      "symbol": "TRUMP",
+      "decimals": 6,
+      "image_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+      "coingecko_coin_id": "official-trump",
+      "total_supply": "999998724803070.0",
+      "normalized_total_supply": "999998724.80307",
+      "price_usd": "0.8277762276",
+      "fdv_usd": "827775172.031083",
+      "total_reserve_in_usd": "4456922.194076094119237620325005154033876331224475978868869756092201117232487523259835424",
+      "volume_usd": {
+        "h24": "15699763.0150549"
+      },
+      "market_cap_usd": "243256973.98296"
+    },
+    "relationships": {
+      "top_pools": {
+        "data": [
+          {
+            "id": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+            "type": "pool"
+          },
+          {
+            "id": "solana_9d9mb8kooFfaD3SctgZtkxQypkshx6ezhbKio89ixyy2",
+            "type": "pool"
+          },
+          {
+            "id": "solana_CRoTdDUM3NJGbuvB7Vr9rhmRxnSswMjnTLC1ANjhwsdq",
+            "type": "pool"
+          }
+        ]
+      }
+    }
+  }
+}

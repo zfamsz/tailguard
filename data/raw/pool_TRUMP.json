@@ -1,0 +1,103 @@
+{
+  "data": {
+    "id": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.8277762276087873698362830611264918455256809408230390183726165",
+      "base_token_price_native_currency": "0.0113540911033683",
+      "quote_token_price_usd": "1.0038976821761318659228325010192369117167727343992130259163525",
+      "quote_token_price_native_currency": "0.0137722445767685",
+      "base_token_price_quote_token": "0.8244183466",
+      "quote_token_price_base_token": "1.2129764022",
+      "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "name": "TRUMP / USDC",
+      "pool_name": "TRUMP / USDC",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2025-01-18T06:53:58Z",
+      "fdv_usd": "824653536.003002",
+      "market_cap_usd": "242339623.765505",
+      "price_change_percentage": {
+        "m5": "0.385",
+        "m15": "1.029",
+        "m30": "1.717",
+        "h1": "1.125",
+        "h6": "-1.534",
+        "h24": "3.893"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 14,
+          "sells": 4,
+          "buyers": 5,
+          "sellers": 3,
+          "unique_traders": 7
+        },
+        "m15": {
+          "buys": 50,
+          "sells": 30,
+          "buyers": 17,
+          "sellers": 13,
+          "unique_traders": 24
+        },
+        "m30": {
+          "buys": 106,
+          "sells": 63,
+          "buyers": 30,
+          "sellers": 26,
+          "unique_traders": 42
+        },
+        "h1": {
+          "buys": 161,
+          "sells": 170,
+          "buyers": 41,
+          "sellers": 46,
+          "unique_traders": 66
+        },
+        "h6": {
+          "buys": 1626,
+          "sells": 1705,
+          "buyers": 249,
+          "sellers": 242,
+          "unique_traders": 365
+        },
+        "h24": {
+          "buys": 12088,
+          "sells": 12404,
+          "buyers": 1334,
+          "sellers": 1369,
+          "unique_traders": 1742
+        }
+      },
+      "volume_usd": {
+        "m5": "4230.5089861685",
+        "m15": "23270.425241766",
+        "m30": "42212.9057278883",
+        "h1": "81652.9400828339",
+        "h6": "1009224.86315495",
+        "h24": "9440327.30195105"
+      },
+      "reserve_in_usd": "3687335.058",
+      "locked_liquidity_percentage": null
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "meteora",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

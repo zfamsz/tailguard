@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TailGuard — Solana Token Safety Agent</title>
+<meta name="description" content="TailGuard is an AI agent that vets newly-listed Solana tokens using live CoinGecko API onchain data: holder concentration, liquidity lock, trader PnL, and a transparent risk score.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">TG</div>
+    <div>
+      <h1>TailGuard</h1>
+      <p class="tagline" data-i18n="tagline">AI agent that vets newly-listed Solana tokens before you ape in.</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span id="mode-badge" class="mode-badge snapshot">SNAPSHOT DEMO</span>
+    <button id="lang-toggle" class="btn ghost" type="button">ID</button>
+  </div>
+</header>
+
+<main>
+  <section class="panel scan-panel">
+    <p id="snapshot-note" class="muted"></p>
+    <div class="scan-row">
+      <button id="run-scan" class="btn primary" type="button">Run agent scan</button>
+      <span class="muted small"><span data-i18n="calls">API calls this session</span>: <b id="api-calls">0</b></span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 data-i18n="agent_log">Agent log</h2>
+    <div id="agent-log" class="log" aria-live="polite"></div>
+  </section>
+
+  <section class="panel">
+    <h2 data-i18n="verdicts">Verdict board</h2>
+    <div id="verdict-board" class="board">
+      <p class="muted">Run the agent scan to see verdicts.</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 data-i18n="new_pools">New pools (last 48h)</h2>
+    <div class="table-wrap">
+      <table class="pools">
+        <thead>
+          <tr><th>Pool</th><th>DEX</th><th>Age</th><th>Reserve</th><th>Vol 24h</th><th>Chg 24h</th><th>Score</th></tr>
+        </thead>
+        <tbody id="new-pools-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 data-i18n="lookup">Investigate any token</h2>
+    <div class="lookup-row">
+      <input id="lookup-input" type="text" data-i18n-ph="lookup_ph" placeholder="Paste a Solana token mint address…" autocomplete="off" spellcheck="false">
+      <button id="lookup-btn" class="btn" type="button" data-i18n="lookup_btn">Investigate</button>
+    </div>
+    <div id="lookup-result"></div>
+  </section>
+
+  <section class="panel">
+    <h2 data-i18n="watchlist">Watchlist</h2>
+    <div id="watchlist"></div>
+  </section>
+
+  <section class="panel" id="key-panel">
+    <h2 data-i18n="key_title">CoinGecko API key</h2>
+    <p class="muted" data-i18n="key_hint">Live mode needs your own free key. It stays in this browser only and is never sent anywhere except api.coingecko.com / pro-api.coingecko.com.</p>
+    <div class="lookup-row">
+      <input id="api-key" type="password" data-i18n-ph="key_ph" placeholder="Paste your CoinGecko API key…" autocomplete="off" spellcheck="false">
+      <button id="save-key" class="btn primary" type="button" data-i18n="key_save">Save key &amp; go live</button>
+      <button id="clear-key" class="btn ghost" type="button" data-i18n="key_clear">Remove key</button>
+    </div>
+    <p class="small"><a href="https://www.coingecko.com/en/api/pricing" target="_blank" rel="noopener" data-i18n="key_get">Get a free Demo key</a></p>
+  </section>
+</main>
+
+<footer>
+  <p class="muted small" data-i18n="disclaimer">Not financial advice. Scores are rule-based heuristics from public onchain data, not an audit. Data by CoinGecko API.</p>
+  <p class="small">TailGuard · Long Tail Hackathon (CoinGecko API × Superteam) · Built by <a href="https://earn.superteam.fun/t/zfamsz" target="_blank" rel="noopener">zfamsz</a> · <a href="https://x.com/_crypton_id" target="_blank" rel="noopener">@_crypton_id</a></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+{
+  "data": {
+    "id": "solana_Gq2oMdyBEpZXok51C9PdkodyNB9zdPU8nRRScZVzCKo4",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.000104076370390739444882141575302993266689591585465626589752654824",
+      "base_token_price_native_currency": "0.00000121600324275268",
+      "quote_token_price_usd": "72.680398409638558390043650872084806724795850313",
+      "quote_token_price_native_currency": "1.0",
+      "base_token_price_quote_token": "0.000001216003243",
+      "quote_token_price_base_token": "822366.228017854",
+      "address": "Gq2oMdyBEpZXok51C9PdkodyNB9zdPU8nRRScZVzCKo4",
+      "name": "Warren / SOL",
+      "pool_name": "Warren / SOL",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-02T04:12:00Z",
+      "fdv_usd": null,
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "196.23",
+        "m15": "196.23",
+        "m30": "196.23",
+        "h1": "196.23",
+        "h6": "196.23",
+        "h24": "196.23"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 64,
+          "sells": 50,
+          "buyers": 38,
+          "sellers": 24,
+          "unique_traders": 40
+        },
+        "m15": {
+          "buys": 64,
+          "sells": 50,
+          "buyers": 38,
+          "sellers": 24,
+          "unique_traders": 40
+        },
+        "m30": {
+          "buys": 64,
+          "sells": 50,
+          "buyers": 38,
+          "sellers": 24,
+          "unique_traders": 40
+        },
+        "h1": {
+          "buys": 64,
+          "sells": 50,
+          "buyers": 38,
+          "sellers": 24,
+          "unique_traders": 40
+        },
+        "h6": {
+          "buys": 64,
+          "sells": 50,
+          "buyers": 38,
+          "sellers": 24,
+          "unique_traders": 40
+        },
+        "h24": {
+          "buys": 64,
+          "sells": 50,
+          "buyers": 38,
+          "sellers": 24,
+          "unique_traders": 40
+        }
+      },
+      "volume_usd": {
+        "m5": "2856.8301874018",
+        "m15": "2856.8301874018",
+        "m30": "2856.8301874018",
+        "h1": "2856.8301874018",
+        "h6": "2856.8301874018",
+        "h24": "2856.8301874018"
+      },
+      "reserve_in_usd": "3741.5394",
+      "locked_liquidity_percentage": null
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_5Ltn63xVvbQS3jNuj2fEanyTCyiqaSjwmgcSuL1hoHXr",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_So11111111111111111111111111111111111111112",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "meteora-damm-v2",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

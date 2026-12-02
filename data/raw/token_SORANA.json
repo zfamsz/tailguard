@@ -1,0 +1,39 @@
+{
+  "data": {
+    "id": "solana_E9HWfv2kDC9p99K6UF6MbrrtuXFhDHRQBtV8QuHypump",
+    "type": "token",
+    "attributes": {
+      "address": "E9HWfv2kDC9p99K6UF6MbrrtuXFhDHRQBtV8QuHypump",
+      "name": "SORANA",
+      "symbol": "SORANA",
+      "decimals": 6,
+      "image_url": "https://assets.geckoterminal.com/01vlxfoixfyhq4yovt5lxxaf4uq3",
+      "coingecko_coin_id": null,
+      "total_supply": null,
+      "normalized_total_supply": "0.0",
+      "price_usd": "0.000003187760491",
+      "fdv_usd": null,
+      "total_reserve_in_usd": null,
+      "volume_usd": {
+        "h24": null
+      },
+      "market_cap_usd": null,
+      "launchpad_details": {
+        "graduation_percentage": 23.2,
+        "completed": false,
+        "completed_at": null,
+        "migrated_destination_pool_address": null
+      }
+    },
+    "relationships": {
+      "top_pools": {
+        "data": [
+          {
+            "id": "solana_9m1gYB3qkbwmLXJ5rb88fSQXdPAgLbjbg2g7m4sZbsXp",
+            "type": "pool"
+          }
+        ]
+      }
+    }
+  }
+}

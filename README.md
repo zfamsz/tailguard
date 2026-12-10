@@ -3,7 +3,7 @@
 An AI agent that vets newly-listed Solana tokens before you ape in, built for the
 **Long Tail Hackathon (CoinGecko API × Superteam, 1–15 Dec 2026)**, track **AI Agents**.
 
-- Live demo: https://tailguard-app.pages.dev (Cloudflare Pages).
+- Live demo: https://zfamsz.github.io/tailguard/ (GitHub Pages, same as the demo video). Alternative: https://tailguard-app.pages.dev (Cloudflare Pages).
 
 TailGuard is not a dashboard. It is an agent loop:
 

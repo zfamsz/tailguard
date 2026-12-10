@@ -40,16 +40,20 @@ DEXs (pump.fun, Raydium, Meteora, Orca, PumpSwap) via the CoinGecko onchain API.
 Every card links the token on Solscan and the pool on GeckoTerminal. Read-only —
 no wallet connection, no transaction, no signing.
 
-**Repo (public, to be created):** https://github.com/zfamsz/tailguard
+**Repo (public):** https://github.com/zfamsz/tailguard (branch `main`; README links the demo — pages.dev as primary, github.io as alternative)
 
-**Demo video:** (link to be added after recording — max 3 min, see plan below)
+**Demo (primary):** https://tailguard-app.pages.dev
+Alternative: https://zfamsz.github.io/tailguard/ — same link as shown in the video.
+
+**Demo video:** https://youtube.com/shorts/woVVUnatxFo — "TailGuard — Live Demo (CoinGecko Long Tail Hackathon)", 1 min 15 sec, Unlisted, recorded 2 Dec 2026 (within the 3-min limit).
 
 **Team on X:** @_crypton_id
 
-## Demo video plan (max 3:00)
+## Demo video — DONE (recorded 2 Dec 2026)
 
-Record on phone, screen-record the deployed demo + voiceover (Bahasa Indonesia with
-English terms is fine; judges read English — keep on-screen text English).
+Video: https://youtube.com/shorts/woVVUnatxFo — "TailGuard — Live Demo (CoinGecko Long Tail Hackathon)", 1 min 15 sec, Unlisted. It follows the plan below (recorded on phone, screen-record of the deployed demo, demo link shown is https://zfamsz.github.io/tailguard/).
+
+Plan it was recorded against (max 3:00):
 
 - 0:00–0:15 — Hook: "Token Solana baru muncul tiap menit. Kebanyakan jebakan."
   Show TailGuard header + mode badge.
@@ -67,9 +71,9 @@ Do NOT show the API key value on screen at any point (blur the key field).
 
 ## Pre-submit checklist
 
-- [ ] Repo `zfamsz/tailguard` created (public) + all files pushed, no key anywhere
-- [ ] Live demo deployed (GitHub Pages or Vercel free) — link works from phone
-- [ ] Demo video recorded (max 3 min) + uploaded (YouTube unlisted or as required)
-- [ ] Submit fields pasted on Superteam Earn, track AI Agents
-- [ ] Famsz taps Submit himself before 15 Dec 23:59 UTC
+- [x] Repo `zfamsz/tailguard` created (public) + all files pushed, no key anywhere — done, branch `main`
+- [x] Live demo deployed (GitHub Pages or Vercel free) — link works from phone — primary https://tailguard-app.pages.dev, alternative https://zfamsz.github.io/tailguard/
+- [x] Demo video recorded (max 3 min) + uploaded (YouTube unlisted or as required) — done 2 Dec 2026, 1 min 15 sec, Unlisted: https://youtube.com/shorts/woVVUnatxFo
+- [x] Submit fields pasted on Superteam Earn, track AI Agents — VERIFIED 10 Dec 11:08 WIB: submission exists and is saved (Edit Submission + Update button), editable until 16 Dec 06:59 WIB
+- [x] Submitted on Superteam Earn before deadline — submission saved and verified 10 Dec 11:08 WIB, still editable until 16 Dec 06:59 WIB
 - [ ] Cutoff rule: if 1h before deadline the blocker is unresolved, cancel submit

@@ -160,3 +160,10 @@ footer { max-width: 1020px; margin: 0 auto; padding: 0 20px 28px; }
 .faq summary::after { content: "+"; color: var(--muted, #9aa0aa); }
 .faq[open ] summary::after { content: "×"; }
 .faq p { margin: 10px 0 0; line-height: 1.6; }
+
+.stats-row { display: flex; gap: 12px; margin-bottom: 16px; }
+.stat { flex: 1; border: 1px solid var(--border, #2a2f3a); border-radius: 12px; padding: 16px; text-align: center; }
+.stat b { display: block; font-size: 32px; }
+.stat b.good { color: #4ade80; }
+.stat b.bad { color: #f87171; }
+.stat span { color: var(--muted, #9aa0aa); font-size: 14px; }

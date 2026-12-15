@@ -70,6 +70,16 @@
     <div id="watchlist"></div>
   </section>
 
+  <section class="panel">
+    <h2 data-i18n="faq_title">FAQ</h2>
+    <details class="faq"><summary data-i18n="faq1_q">What is TailGuard?</summary><p class="muted" data-i18n="faq1_a">TailGuard is an AI agent that vets newly-listed Solana tokens before you ape in. It reads live CoinGecko onchain data and gives every token a transparent 0-100 safety score with the reasons behind it.</p></details>
+    <details class="faq"><summary data-i18n="faq2_q">Is TailGuard free?</summary><p class="muted" data-i18n="faq2_a">Yes. The demo runs on snapshot data with no account. For live data, paste your own free CoinGecko Demo API key — it stays in your browser only.</p></details>
+    <details class="faq"><summary data-i18n="faq3_q">How do I check if a Solana token is safe?</summary><p class="muted" data-i18n="faq3_a">Paste the token mint address into Investigate any token. TailGuard checks holder concentration, liquidity lock, pool age, reserve size, trading activity, and top trader PnL, then scores the risk. A good score is not a guarantee.</p></details>
+    <details class="faq"><summary data-i18n="faq4_q">What does the score mean?</summary><p class="muted" data-i18n="faq4_a">Scores run 0-100. Higher is safer: SAFE, CAUTION, HIGH RISK, or NOT ENOUGH DATA when a token is too new to verify. Every verdict lists exactly why it got that score.</p></details>
+    <details class="faq"><summary data-i18n="faq5_q">Where does the data come from?</summary><p class="muted" data-i18n="faq5_a">CoinGecko API onchain data for Solana: new pools, trending pools, holders, traders, and liquidity. No wallet connection is needed and TailGuard never holds your funds.</p></details>
+    <details class="faq"><summary data-i18n="faq6_q">How do I get a CoinGecko API key?</summary><p class="muted" data-i18n="faq6_a">Create a free Demo key on the CoinGecko API pricing page, then paste it in the CoinGecko API key panel below to switch from snapshot to live mode.</p></details>
+  </section>
+
   <section class="panel" id="key-panel">
     <h2 data-i18n="key_title">CoinGecko API key</h2>
     <p class="muted" data-i18n="key_hint">Live mode needs your own free key. It stays in this browser only and is never sent anywhere except api.coingecko.com / pro-api.coingecko.com.</p>

@@ -54,6 +54,11 @@ const I18N = {
     rescan: "Re-scan",
     star: "Watch",
     unstar: "Unwatch",
+    stats_title: "Scan results at a glance",
+    stat_scanned: "pools scanned",
+    stat_risk: "high risk",
+    stat_safe: "safe",
+    case_title: "Real case from the scan",
     faq_title: "FAQ",
     faq1_q: "What is TailGuard?",
     faq1_a: "TailGuard is an AI agent that vets newly-listed Solana tokens before you ape in. It reads live CoinGecko onchain data and gives every token a transparent 0-100 safety score with the reasons behind it.",
@@ -153,6 +158,11 @@ const I18N = {
     rescan: "Scan ulang",
     star: "Pantau",
     unstar: "Batal pantau",
+    stats_title: "Hasil scan sekilas",
+    stat_scanned: "pool discan",
+    stat_risk: "berisiko tinggi",
+    stat_safe: "aman",
+    case_title: "Kasus nyata dari scan",
     faq_title: "FAQ",
     faq1_q: "Apa itu TailGuard?",
     faq1_a: "TailGuard adalah agen AI yang memeriksa token Solana yang baru listing sebelum kamu masuk. Dia membaca data onchain CoinGecko dan memberi tiap token skor keamanan 0-100 yang transparan lengkap dengan alasannya.",
@@ -649,6 +659,7 @@ function applyLang() {
   $("run-scan").textContent = t("run_scan");
   renderPools();
   renderWatchlist();
+  renderStats();
   if (state.results.length) renderBoard();
 }
 
@@ -752,3 +763,28 @@ document.addEventListener("DOMContentLoaded", () => {
   renderWatchlist();
   updateCalls();
 });
+
+/* ---------- Stats panel (from snapshot pools) ---------- */
+function renderStats() {
+  const pools = (SNAPSHOT.new_pools || []).concat(SNAPSHOT.trending_pools || []);
+  if (!pools.length) return;
+  let risk = 0, safe = 0, worst = null;
+  for (const pool of pools) {
+    const r = scorePool(pool);
+    if (r.verdict === "risk") risk++;
+    if (r.verdict === "safe") safe++;
+    if (!worst || r.score < worst.score) worst = { pool, score: r.score, reasons: r.reasons };
+  }
+  const row = document.getElementById("stats-row");
+  if (row) row.innerHTML =
+    '<div class="stat"><b>' + pools.length + '</b><span>' + esc(t("stat_scanned")) + '</span></div>' +
+    '<div class="stat"><b class="bad">' + risk + '</b><span>' + esc(t("stat_risk")) + '</span></div>' +
+    '<div class="stat"><b class="good">' + safe + '</b><span>' + esc(t("stat_safe")) + '</span></div>';
+  const cs = document.getElementById("case-study");
+  if (cs && worst) {
+    const why = worst.reasons.slice(0, 3).map(r => esc(t(r.k, { v: r.v }))).join(" · ");
+    cs.innerHTML = '<h3>' + esc(t("case_title")) + ' <span class="badge badge-risk">' +
+      esc(t("score")) + ' ' + worst.score + '/100 — ' + esc(t("verdict_risk")) + '</span></h3>' +
+      '<p class="muted"><b>' + esc(worst.pool.name || "") + '</b> — ' + why + '.</p>';
+  }
+}

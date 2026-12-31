@@ -105,6 +105,5 @@ Data by CoinGecko API.
 
 ## Author
 
-Built by [zfamsz](https://github.com/zfamsz) ([@_crypton_id](https://x.com/_crypton_id),
-[Superteam Earn](https://earn.superteam.fun/t/zfamsz)) for the Long Tail Hackathon.
+Built by [zfamsz](https://github.com/zfamsz) ([Superteam Earn](https://earn.superteam.fun/t/zfamsz)) for the Long Tail Hackathon.
 Not financial advice.

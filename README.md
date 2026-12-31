@@ -1,7 +1,6 @@
 # TailGuard — Solana Token Safety Agent
 
-An AI agent that vets newly-listed Solana tokens before you ape in, built for the
-**Long Tail Hackathon (CoinGecko API × Superteam, 1–15 Dec 2026)**, track **AI Agents**.
+An AI agent that vets newly-listed Solana tokens before you ape in.
 
 - Live demo: https://tailguard-app.pages.dev (Cloudflare Pages). Alternative: https://zfamsz.github.io/tailguard/ (GitHub Pages, same as the demo video).
 
@@ -97,7 +96,7 @@ on GeckoTerminal. No wallet connection, no transaction, no signing — read-only
 ## Security
 
 **Never commit an API key.** This repo contains no key. Keys live in the browser
-only. A leaked key takes a hackathon entry out of the running.
+only.
 
 ## Attribution
 
@@ -105,5 +104,5 @@ Data by CoinGecko API.
 
 ## Author
 
-build by zfamsz for the Long Tail Hackathon.
+build by zfamsz
 Not financial advice.

@@ -76,7 +76,7 @@
     <div id="case-study"></div>
   </section>
 
-  <section class="panel">
+  <section class="panel" id="faq">
     <h2 data-i18n="faq_title">FAQ</h2>
     <details class="faq"><summary data-i18n="faq1_q">What is TailGuard?</summary><p class="muted" data-i18n="faq1_a">TailGuard is an AI agent that vets newly-listed Solana tokens before you ape in. It reads live CoinGecko onchain data and gives every token a transparent 0-100 safety score with the reasons behind it.</p></details>
     <details class="faq"><summary data-i18n="faq2_q">Is TailGuard free?</summary><p class="muted" data-i18n="faq2_a">Yes. The demo runs on snapshot data with no account. For live data, paste your own free CoinGecko Demo API key — it stays in your browser only.</p></details>
@@ -99,6 +99,20 @@
 </main>
 
 <footer>
+  <nav class="footer-nav" aria-label="Footer">
+    <div class="footer-col">
+      <h3 data-i18n="foot_product">Product</h3>
+      <a href="#faq" data-i18n="foot_how">How it works</a>
+      <a href="#key-panel" data-i18n="foot_live">Go live</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h3 data-i18n="foot_build">Build</h3>
+      <a href="https://github.com/zfamsz/tailguard" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/zfamsz/tailguard#readme" target="_blank" rel="noopener">Docs</a>
+      <a href="https://github.com/zfamsz/tailguard/blob/main/LICENSE" target="_blank" rel="noopener">MIT license</a>
+    </div>
+  </nav>
   <p class="muted small" data-i18n="disclaimer">Not financial advice. Scores are rule-based heuristics from public onchain data, not an audit. Data by CoinGecko API.</p>
   <p class="small">TailGuard · Long Tail Hackathon (CoinGecko API × Superteam) · Built by <a href="https://earn.superteam.fun/t/zfamsz" target="_blank" rel="noopener">zfamsz</a> · <a href="https://x.com/_crypton_id" target="_blank" rel="noopener">@_crypton_id</a></p>
 </footer>

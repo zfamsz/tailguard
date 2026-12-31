@@ -105,5 +105,5 @@ Data by CoinGecko API.
 
 ## Author
 
-build by zfamsz for the Long Tail Hackathon.
+Built by zfamsz for the Long Tail Hackathon.
 Not financial advice.

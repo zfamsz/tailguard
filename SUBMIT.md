@@ -2,7 +2,7 @@
 
 Deadline: **15 Dec 2026 23:59 UTC (16 Dec 06:59 WIB)**. Winners: 22 Dec 2026.
 Submit at: https://superteam.fun/earn/hackathon/long-tail
-Submitter: zfamsz — X @_crypton_id — https://earn.superteam.fun/t/zfamsz
+Submitter: zfamsz — https://earn.superteam.fun/t/zfamsz
 
 ## Field drafts (copy-paste ready)
 
@@ -46,8 +46,6 @@ no wallet connection, no transaction, no signing.
 Alternative: https://zfamsz.github.io/tailguard/ — same link as shown in the video.
 
 **Demo video:** https://youtube.com/shorts/woVVUnatxFo — "TailGuard — Live Demo (CoinGecko Long Tail Hackathon)", 1 min 15 sec, Unlisted, recorded 2 Dec 2026 (within the 3-min limit).
-
-**Team on X:** @_crypton_id
 
 ## Demo video — DONE (recorded 2 Dec 2026)
 

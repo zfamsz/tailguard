@@ -5,7 +5,7 @@
   --border: #2d333b;
   --text: #e6edf3;
   --muted: #8b949e;
-  --accent: #2f81f7;
+  --accent: #8DC647;
   --green: #3fb950;
   --amber: #d29922;
   --red: #f85149;
@@ -40,7 +40,7 @@ a { color: var(--accent); }
 .brand { display: flex; gap: 12px; align-items: center; }
 .logo {
   width: 46px; height: 46px; border-radius: 12px;
-  background: linear-gradient(135deg, #2f81f7, #3fb950);
+  background: linear-gradient(135deg, #8DC647, #3fb950);
   object-fit: cover; flex-shrink: 0;
 }
 h1 { margin: 0; font-size: 1.7rem; line-height: 1.1; }
@@ -68,7 +68,7 @@ h2 { margin: 0 0 10px; font-size: 1.15rem; }
   padding: 9px 16px; font-size: 0.95rem; cursor: pointer;
 }
 .btn:hover { border-color: var(--accent); }
-.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #0d1117; font-weight: 600; }
 .btn.ghost { background: transparent; }
 .btn:disabled { opacity: 0.6; cursor: wait; }
 .scan-row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
